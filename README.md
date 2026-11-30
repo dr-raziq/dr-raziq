@@ -15,11 +15,9 @@ Project     |       What it does        |       Tools
 
 3. [Open Banking Budget API](https://github.com/dr-raziq/open-banking-budget)       |       PSD2-style API that turns mock bank transactions into an income, expense and category summary.      |       FastAPI, Pydantic, pytest.
 
-4. [Forex Dashboard](https://github.com/dr-raziq/forex-dashboard)       |       Shows a BUY, SELL or HOLD signal for 8 currency pairs from SMA, RSI and news sentiment.     |       Flask, Chart.js, Twelve Data, MarketAux.
+4. [Effect of Euro Volatility on Cross-Border FinTech Payment](https://github.com/dr-raziq/euro-volatility-effect-on-cross-border-fintech-payment)      |       MSc project. Compares PayPal, Wise and Revolut costs on three EUR pairs (2015 to 2019) with time analysis and regression.       |     pandas, statsmodels, Jupyter.
 
-5. [Effect of Euro Volatility on Cross-Border FinTech Payment](https://github.com/dr-raziq/euro-volatility-effect-on-cross-border-fintech-payment)      |       MSc project. Compares PayPal, Wise and Revolut costs on three EUR pairs (2015 to 2019) with time analysis and regression.       |     pandas, statsmodels, Jupyter.
-
-6. [Credit Card Fraud Detection](https://github.com/dr-raziq/credit-card-fraud-detection)       |       BSc final project. Detects fraud on 283,726 transactions using SMOTE, tuned XGBoost and SHAP, with a Streamlit app.     |       XGBoost, SMOTE, SHAP, Streamlit.
+5. [Credit Card Fraud Detection](https://github.com/dr-raziq/credit-card-fraud-detection)       |       BSc final project. Detects fraud on 283,726 transactions using SMOTE, tuned XGBoost and SHAP, with a Streamlit app.     |       XGBoost, SMOTE, SHAP, Streamlit.
 
 
 Skills
